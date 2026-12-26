@@ -1,0 +1,158 @@
+# 弱い表現の辞書（morpheme-matchの形式）
+# 出典: textlint-rule-ja-no-weak-phrase (MIT, (c) azu)
+# 取得元: npm textlint-rule-ja-no-weak-phrase@2.0.1 (package/lib/dict.js)
+# scripts/sync_dicts.pyで生成
+
+entries:
+- id: weak_phrase_1
+  message: '弱い表現: "かも" が使われています。'
+  tokens:
+  - surface_form: かも
+    pos: 助詞
+    pos_detail_1: 副助詞
+    basic_form: かも
+    reading: カモ
+    pronunciation: カモ
+  - surface_form: 。
+    pos: 記号
+    pos_detail_1: 句点
+    basic_form: 。
+    reading: 。
+    pronunciation: 。
+- id: weak_phrase_2
+  message: '弱い表現: "かも" が使われています。'
+  tokens:
+  - surface_form: かも
+    pos: 助詞
+    pos_detail_1: 副助詞
+    basic_form: かも
+    reading: カモ
+    pronunciation: カモ
+  - surface_form: しれ
+    pos: 動詞
+    pos_detail_1: 自立
+    conjugated_type: 一段
+    conjugated_form:
+    - 連用形
+    - 未然形
+    basic_form: しれる
+    reading: シレ
+    pronunciation: シレ
+- id: weak_phrase_3
+  message: '弱い表現: "思う" が使われています。'
+  tokens:
+  - surface_form: 思う
+    pos: 動詞
+    pos_detail_1: 自立
+    conjugated_type: 五段・ワ行促音便
+    conjugated_form: 基本形
+    basic_form: 思う
+    reading: オモウ
+    pronunciation: オモウ
+- id: weak_phrase_4
+  message: '弱い表現: "思います" が使われています。'
+  tokens:
+  - surface_form: 思い
+    pos: 動詞
+    pos_detail_1: 自立
+    conjugated_type: 五段・ワ行促音便
+    conjugated_form: 連用形
+    basic_form: 思う
+    reading: オモイ
+    pronunciation: オモイ
+  - surface_form: ます
+    pos: 助動詞
+    conjugated_type: 特殊・マス
+    conjugated_form: 基本形
+    basic_form: ます
+    reading: マス
+    pronunciation: マス
+- id: weak_phrase_5
+  message: '弱い表現: "可能性を示唆している" が使われています。
+
+    「可能性がある」または「. . . を示唆している」を利用してください。
+
+    弱い表現を二つ重ねることはしないでください。'
+  tokens:
+  - surface_form: 可能
+    pos: 名詞
+    pos_detail_1: 形容動詞語幹
+    basic_form: 可能
+    reading: カノウ
+    pronunciation: カノー
+  - surface_form: 性
+    pos: 名詞
+    pos_detail_1: 接尾
+    pos_detail_2: 一般
+    basic_form: 性
+    reading: セイ
+    pronunciation: セイ
+  - surface_form: を
+    pos: 助詞
+    pos_detail_1: 格助詞
+    pos_detail_2: 一般
+    basic_form: を
+    reading: ヲ
+    pronunciation: ヲ
+  - surface_form: 示唆
+    pos: 名詞
+    pos_detail_1: サ変接続
+    basic_form: 示唆
+    reading: シサ
+    pronunciation: シサ
+  - surface_form: し
+    pos: 動詞
+    pos_detail_1: 自立
+    conjugated_type: サ変・スル
+    conjugated_form: 連用形
+    basic_form: する
+    reading: シ
+    pronunciation: シ
+  - surface_form: て
+    pos: 助詞
+    pos_detail_1: 接続助詞
+    basic_form: て
+    reading: テ
+    pronunciation: テ
+  - surface_form: いる
+    pos: 動詞
+    pos_detail_1: 非自立
+    conjugated_type: 一段
+    conjugated_form: 基本形
+    basic_form: いる
+    reading: イル
+    pronunciation: イル
+
+# ja-prose-lintで追加した語句。取得元の辞書にはない。
+# scripts/sync_dicts.pyで更新しても残る。
+extra_patterns:
+- id: extra_to_omowareru
+  pattern: と思われる
+  message: '弱い表現: "と思われる" が使われています。'
+- id: extra_to_kangaeru
+  pattern: と考える
+  message: '弱い表現: "と考える" が使われています。'
+- id: extra_to_kangaemasu
+  pattern: と考えます
+  message: '弱い表現: "と考えます" が使われています。'
+- id: extra_to_kanjiru
+  pattern: と感じる
+  message: '弱い表現: "と感じる" が使われています。'
+- id: extra_to_ieru
+  pattern: と言える
+  message: '弱い表現: "と言える" が使われています。'
+- id: extra_darou
+  pattern: だろう
+  message: '弱い表現: "だろう" が使われています。'
+- id: extra_deshou
+  pattern: でしょう
+  message: '弱い表現: "でしょう" が使われています。'
+- id: extra_kigasuru
+  pattern: 気がする
+  message: '弱い表現: "気がする" が使われています。'
+- id: extra_youna_kigasuru
+  pattern: ような気がする
+  message: '弱い表現: "ような気がする" が使われています。'
+- id: extra_kanousei_ga_aru
+  pattern: 可能性がある
+  message: '弱い表現: "可能性がある" が使われています。'

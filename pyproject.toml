@@ -1,0 +1,55 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "ja-prose-lint"
+version = "0.1.0"
+description = "LaTeXとMarkdownの日本語の文章を校正するコマンドラインツール"
+authors = [{ name = "ycookiey" }]
+license = "MIT"
+license-files = ["LICENSE", "NOTICE.md", "LICENSES/*"]
+readme = "README.md"
+requires-python = ">=3.10"
+keywords = ["japanese", "prose", "lint", "linter", "proofreading", "latex", "markdown"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "Natural Language :: Japanese",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Text Processing :: Linguistic",
+]
+dependencies = [
+    "janome>=0.5",
+    "pyyaml>=6",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7",
+    "build>=1",
+]
+sync = [
+    "esprima>=4",
+]
+
+[project.urls]
+Homepage = "https://github.com/ycookiey/ja-prose-lint"
+Repository = "https://github.com/ycookiey/ja-prose-lint"
+Issues = "https://github.com/ycookiey/ja-prose-lint/issues"
+
+[project.scripts]
+ja-prose-lint = "ja_prose_lint.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ja_prose_lint"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

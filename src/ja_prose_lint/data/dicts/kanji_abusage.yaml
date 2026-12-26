@@ -1,0 +1,225 @@
+# 語句の誤用の辞書
+# 出典: textlint-rule-ja-no-abusage (MIT, (c) azu)
+# 取得元: https://raw.githubusercontent.com/textlint-ja/textlint-rule-ja-no-abusage/master/dict/prh.yml
+# scripts/sync_dicts.pyで生成
+
+patterns:
+- pattern: 値を返却する
+  suggestion: 値を返す
+  note: See http://qiita.com/scivola/items/d9f26ea13691f8c5e6a4
+- pattern: (メソッド|関数)の返却値
+  suggestion: $1の返り値
+  note: See http://qiita.com/scivola/items/d9f26ea13691f8c5e6a4
+- pattern: 例外を補足
+  suggestion: 例外を捕捉
+  note: ''
+- pattern: 似て異なるもの
+  suggestion: 似て非なるもの
+  note: ''
+- pattern: 愛苦しい
+  suggestion: 愛くるしい
+  note: http://dictionary.goo.ne.jp/jn/692/meaning/m0u/
+- pattern: 悪どい
+  suggestion: あくどい
+  note: https://web.archive.org/web/20150408184042/http://japanknowledge.com/articles/blognihongo/entry.html?entryid=173
+- pattern: (うんちく|薀蓄)を垂れる
+  suggestion: $1を傾ける
+  note: https://gakumado.mynavi.jp/gmd/articles/27802
+- pattern: 転稼
+  suggestion: 転嫁
+  note: https://gakumado.mynavi.jp/gmd/articles/27802
+- pattern: こんにちわ
+  suggestion: こんにちは
+  note: http://japanknowledge.com/articles/blognihongo/entry.html?entryid=113
+- pattern: 愛想を(振り|ふり)まく
+  suggestion: 愛嬌を$1まく
+  note: https://web.archive.org/web/20150408182846/http://japanknowledge.com/articles/blognihongo/entry.html?entryid=115
+- pattern: 論戦を張る
+  suggestion: 論陣を張る
+  note: https://web.archive.org/web/20150407172247/http://japanknowledge.com/articles/blognihongo/entry.html?entryid=119
+- pattern: (いさぎ良い|潔よい)
+  suggestion: 潔い
+  note: https://web.archive.org/web/20150407155736/http://japanknowledge.com/articles/blognihongo/entry.html?entryid=169
+- pattern: 寸暇を惜しまず
+  suggestion: 寸暇を惜しんで
+  note: https://web.archive.org/web/20150408185444/http://japanknowledge.com/articles/blognihongo/entry.html?entryid=132
+- pattern: 寸暇を置かず
+  suggestion: 間を置かず
+  note: https://web.archive.org/web/20150407185011/http://japanknowledge.com/articles/blognihongo/entry.html?entryid=133
+- pattern: 一つ返事
+  suggestion: 二つ返事
+  note: https://web.archive.org/web/20150408185551/http://japanknowledge.com/articles/blognihongo/entry.html?entryid=131
+- pattern: 怒り心頭に達する
+  suggestion: 怒り心頭に発する
+  note: https://web.archive.org/web/20150408185212/http://japanknowledge.com/articles/blognihongo/entry.html?entryid=188
+- pattern: 熱にうなされる
+  suggestion: 熱に浮かされる
+  note: https://web.archive.org/web/20150407160525/http://japanknowledge.com/articles/blognihongo/entry.html?entryid=48
+- pattern: やるせぬ
+  suggestion: やるせない
+  note: https://web.archive.org/web/20150408185109/http://japanknowledge.com/articles/blognihongo/entry.html?entryid=203
+- pattern: 馬脚を(晒す|さらす|出す)
+  suggestion: 馬脚を露わす
+  note: https://web.archive.org/web/20150407184513/http://japanknowledge.com/articles/blognihongo/entry.html?entryid=209
+- pattern: 雪辱を晴らす
+  suggestion: 雪辱を果たす
+  note: https://web.archive.org/web/20150407155513/http://japanknowledge.com/articles/blognihongo/entry.html?entryid=212
+- pattern: うる覚え
+  suggestion: うろ覚え
+  note: https://web.archive.org/web/20150407161100/http://japanknowledge.com/articles/blognihongo/entry.html?entryid=216
+- pattern: 頭を(傾げる|かしげる|かたげる)
+  suggestion: 首を$1
+  note: https://web.archive.org/web/20150408190425/http://japanknowledge.com/articles/blognihongo/entry.html?entryid=213
+- pattern: 口先三寸
+  suggestion: 舌先三寸
+  note: https://web.archive.org/web/20140517134132/http://japanknowledge.com/articles/blognihongo/entry.html?entryid=224
+- pattern: 舌の先の乾かぬ
+  suggestion: 舌の根の乾かぬ
+  note: https://web.archive.org/web/20150408184454/http://japanknowledge.com/articles/blognihongo/entry.html?entryid=226
+- pattern: 悪評(?:嘖々|嘖嘖|さくさく)
+  suggestion: 悪評高い
+  note: https://www.nhk.or.jp/bunken/summary/kotoba/gimon/128.html
+- pattern: 器管
+  suggestion: 器官
+  note: https://web.archive.org/web/20140726094700/https://japanknowledge.com/articles/blognihongo/entry.html?entryid=235
+- pattern: (火蓋|火ぶた)を(?:切って)?落とす
+  suggestion: $1を切る
+  note: http://japanknowledge.com/articles/blognihongo/entry.html?entryid=314
+- pattern: (火蓋|火ぶた)が(?:切って)?落とされる
+  suggestion: $1が切られる
+  note: https://www.nhk.or.jp/bunken/summary/kotoba/gimon/137.html
+- pattern: (取り付く|とりつく)(?:暇|ヒマ|ひま)(も|が)(無い|ない)
+  suggestion: $1島$2$3
+  note: https://web.archive.org/web/20150206044421/http://japanknowledge.com/articles/blognihongo/entry.html?entryid=264
+- pattern: 上(?:や|へ)下への
+  suggestion: 上を下への
+  note: https://web.archive.org/web/20150417042551/http://japanknowledge.com/articles/blognihongo/entry.html?entryid=274
+- pattern: 押しも押されぬ
+  suggestion: 押しも押されもせぬ
+  note: https://web.archive.org/web/20150710180524/http://japanknowledge.com/articles/blognihongo/entry.html?entryid=286
+- pattern: 掻き入れ
+  suggestion: 書き入れ
+  note: http://japanknowledge.com/articles/blognihongo/entry.html?entryid=309
+- pattern: 引くに引かれない
+  suggestion: 引くに引けない
+  note: https://www.nhk.or.jp/bunken/summary/kotoba/uraomote/110.html
+- pattern: 死ぬに死なれない
+  suggestion: 死ぬに死ねない
+  note: https://www.nhk.or.jp/bunken/summary/kotoba/uraomote/110.html
+- pattern: 腹が煮えくり返る
+  suggestion: 腸が煮えくり返る
+  note: https://www.nhk.or.jp/bunken/summary/kotoba/uraomote/110.html
+- pattern: 胸先三寸
+  suggestion: 胸三寸
+  note: https://www.nhk.or.jp/bunken/summary/kotoba/uraomote/110.html
+- pattern: 肝に据えかねる
+  suggestion: 腹に据えかねる
+  note: https://www.nhk.or.jp/bunken/summary/kotoba/uraomote/110.html
+- pattern: 鼻にも(?:かけない|掛けない)
+  suggestion: 鼻も引っ掛けない
+  note: https://www.nhk.or.jp/bunken/summary/kotoba/uraomote/110.html
+- pattern: へそを抱えて
+  suggestion: 腹を抱えて
+  note: https://www.nhk.or.jp/bunken/summary/kotoba/uraomote/110.html
+- pattern: 後ろ立て
+  suggestion: 後ろ盾
+  note: http://woman.mynavi.jp/article/140212-30/
+- pattern: 絶対絶命
+  suggestion: 絶体絶命
+  note: 参照 講談社校閲部『熟練校閲者が教える　間違えやすい日本語実例集  』講談社文庫、2018年。
+- pattern: 有頂点
+  suggestion: 有頂天
+  note: 参照 講談社校閲部『熟練校閲者が教える　間違えやすい日本語実例集  』講談社文庫、2018年。
+- pattern: (自分本位|自[己分]本意)
+  suggestion: 自己本位
+  note: 参照 講談社校閲部『熟練校閲者が教える　間違えやすい日本語実例集  』講談社文庫、2018年。
+- pattern: 一発即発
+  suggestion: 一触即発
+  note: ''
+- pattern: 意気高々
+  suggestion: 意気揚々
+  note: ''
+- pattern: 青色吐息
+  suggestion: 青息吐息
+  note: ''
+- pattern: 固定概念
+  suggestion: 固定観念
+  note: ''
+- pattern: 目(に|にも|が)止ま([らろりっるれ])
+  suggestion: 目$1留ま$2
+  note: 「止」は動作の停止、「留」は意識を向ける時に使う
+- pattern: 目を止め
+  suggestion: 目を留め
+  note: 「止」は動作の停止、「留」は意識を向ける時に使う
+- pattern: 無理([のが])効かない
+  suggestion: 無理$1利かない
+  note: 「効」は具体的な効果がある時に使う
+- pattern: 睨みを効かせ
+  suggestion: 睨みを利かせ
+  note: 「効」は具体的な効果がある時に使う
+- pattern: ([気癪])に触る
+  suggestion: $1に障る
+  note: 部位に触れて不快に覚えることを「障」と表す
+- pattern: 見るに[耐絶]えない
+  suggestion: 見るに堪えない
+  note: （それをする）価値があることを「堪える」という
+- pattern: 頭に留め[て]?[置お]く
+  suggestion: 頭に入れておく
+  note: ''
+- pattern: (?:関心|感心)を買う
+  suggestion: 歓心を買う
+  note: ''
+- pattern: 恩を着る
+  suggestion: 恩に着る
+  note: ''
+- pattern: 脚光を集め
+  suggestion: 脚光を浴び
+  note: ''
+- pattern: 口が[固硬]い
+  suggestion: 口が堅い
+  note: 堅実さを意味する「堅い」を用いる
+- pattern: 思いも([付つ])かない
+  suggestion: 思い$1かない
+  note: 「思いつかない」で一つの動詞
+- pattern: 足り([得え])ない
+  suggestion: たり$1ない
+  note: 参照 講談社校閲部『熟練校閲者が教える　間違えやすい日本語実例集  』講談社文庫、2018年。
+- pattern: 案の[上条]
+  suggestion: 案の定
+  note: 参照 講談社校閲部『熟練校閲者が教える　間違えやすい日本語実例集  』講談社文庫、2018年。
+- pattern: 合いの手を打つ
+  suggestion: 合いの手を入れる
+  note: 参照 https://japanknowledge.com/articles/blognihongo/entry.html?entryid=221
+- pattern: 相(づち|槌)を入れる
+  suggestion: 相$1を打つ
+  note: 参照 https://japanknowledge.com/articles/blognihongo/entry.html?entryid=221
+- pattern: 耳障り([のが])?([良よ]い)
+  suggestion: 耳当たり$1$2
+  note: 参照 http://www.bunka.go.jp/prmagazine/rensai/kotoba/kotoba_004.html
+- pattern: 無理なからぬ
+  suggestion: 無理からぬ
+  note: 参照 神永曉『微妙におかしな日本語:ことばの結びつきの正解・不正解』草思社、2018年。
+- pattern: 間髪([い容]れず|[を]?[お置]かず)
+  suggestion: 間髪をいれず
+  note: 参照 神永曉『微妙におかしな日本語:ことばの結びつきの正解・不正解』草思社、2018年。
+- pattern: 食指[をが](そそる|そそられる|伸ばす)
+  suggestion: 食指が動く
+  note: 参照 神永曉『微妙におかしな日本語:ことばの結びつきの正解・不正解』草思社、2018年。
+- pattern: 念頭に(入れる|する)
+  suggestion: 念頭におく
+  note: 参照 神永曉『微妙におかしな日本語:ことばの結びつきの正解・不正解』草思社、2018年。
+- pattern: 嫌気が(して|した)
+  suggestion: 嫌気が差$1
+  note: 参照 神永曉『微妙におかしな日本語:ことばの結びつきの正解・不正解』草思社、2018年。
+- pattern: 精魂(が)?尽き
+  suggestion: 精根$1尽き
+  note: 参照 神永曉『微妙におかしな日本語:ことばの結びつきの正解・不正解』草思社、2018年。
+- pattern: 苦虫を[か噛]んだような
+  suggestion: 苦虫を噛み潰したような
+  note: 参照 神永曉『微妙におかしな日本語:ことばの結びつきの正解・不正解』草思社、2018年。
+- pattern: 喝(を)?入れ
+  suggestion: 活$1入れ
+  note: 参照 神永曉『微妙におかしな日本語:ことばの結びつきの正解・不正解』草思社、2018年。
+- pattern: 一同に会する
+  suggestion: 一堂に会する
+  note: 参照 神永曉『微妙におかしな日本語:ことばの結びつきの正解・不正解』草思社、2018年。
